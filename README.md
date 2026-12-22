@@ -4,7 +4,7 @@ Admissions landing page for Bright Start Foundation Centre, Ahmedabad (2027–28
 
 - `index.html`: the landing page
 - `thank-you.html`: shown after an enquiry is sent
-- `images/`: photos and logo from brightstart.in
+- `images/`: photos and logo from brightstart.in, except the three stock photos below
 - `google-sheet-script.gs`: script that saves enquiries to a Google Sheet
 - Deployed on Vercel as a static site (no build step)
 
@@ -19,3 +19,11 @@ While it is empty, the form opens an email to info@brightstart.in.
 - Parent testimonials section: 3 to 4 real parent videos
 - Programme-wise fees
 - Privacy policy page
+
+## Stock photos (free licence, not Bright Start children)
+
+Replace these with the school's own photos when available.
+
+- `why-beyond-letters.jpg`: https://www.pexels.com/photo/girl-in-red-hat-painting-20263901/
+- `why-independence.jpg`: https://www.pexels.com/photo/young-child-at-montessori-school-desk-31864418/
+- `why-next-step.jpg`: https://unsplash.com/photos/young-girl-with-backpack-walking-on-sandy-ground-mTyxMjTiTko
