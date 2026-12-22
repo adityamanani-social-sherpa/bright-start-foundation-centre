@@ -136,6 +136,17 @@ section{padding-top:64px}.head{margin-bottom:32px}.stats{padding:16px 0}
 @media(max-width:900px){.mid{gap:32px!important}}
 @media(max-width:700px){.nav>img,.nav>a>img{width:auto;height:64px}.cns{grid-template-columns:minmax(0,1fr)}.ranks.firsts{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.firsts .rank{height:180px!important;min-height:0;padding:16px}.firsts .rank h3{font-size:20px}.slider.wide>*{flex-basis:85vw}.vis{padding-block:64px}.hero .bg{object-position:60% 50%!important}.fees td:nth-child(2)::before{content:"Born from"!important}.fees td:nth-child(3)::before{content:"Born up to"!important}}
 @media(prefers-reduced-motion:reduce){.stats div{animation:none}html{scroll-behavior:auto}}
+/* Hero: clean solid area behind the words, photo kept clear of the text */
+.hero{background:#003638}.hero h1{text-shadow:none}
+.hero .copy .lead{font-size:20px;line-height:28px;font-weight:500;margin-bottom:20px}
+.hero .copy .lead+p,.hero .copy .p2{font-size:15px;line-height:25px;color:#ffffffc7;max-width:500px;text-wrap:pretty}
+.hero .copy .p2{margin-top:8px}.hero .copy .btns{margin-top:36px}
+@media(min-width:1201px){.hero h1{font-size:72px;line-height:.98;margin-bottom:24px}.hero .tag{left:44px;top:44px}.hero .copy{left:44px;bottom:48px}
+.hero .bg{left:auto;right:0;width:74%;object-position:50% 60%!important}
+.hero::after{background:linear-gradient(90deg,#003638 0%,#003638 30%,#003638f2 38%,#003638b3 48%,#00363840 60%,#00363800 70%)!important}}
+@media(min-width:701px) and (max-width:1200px){.hero .bg{height:520px;object-position:50% 40%!important}.hero::after{background:linear-gradient(180deg,#00363800 0,#00363833 200px,#003638 520px)!important}.hero .copy{margin-top:300px}}
+@media(max-width:700px){.hero{background:#003638}.hero .bg{height:340px;object-position:60% 40%!important;-webkit-mask-image:none;mask-image:none}.hero::after{background:linear-gradient(180deg,#00363800 0,#00363826 160px,#003638 340px)!important}
+.hero .copy{margin-top:236px!important}.hero .copy .lead{font-size:17px;line-height:25px;margin-bottom:14px}.hero .copy .btns{margin-top:28px}}
 form button.sending{opacity:.7;cursor:wait}.form-note{margin-top:12px;padding:12px 14px;border-radius:4px;font-size:13px;line-height:1.5}.form-note.good{background:#e8f6ee;color:#14532d}.form-note.bad{background:#fdecec;color:#8a1c1c}
 </style></head>
 <body>
