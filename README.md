@@ -24,6 +24,6 @@ While it is empty, the form opens an email to info@brightstart.in.
 
 Replace these with the school's own photos when available.
 
-- `why-beyond-letters.jpg`: https://www.pexels.com/photo/girl-in-red-hat-painting-20263901/
-- `why-independence.jpg`: https://www.pexels.com/photo/young-child-at-montessori-school-desk-31864418/
-- `why-next-step.jpg`: https://unsplash.com/photos/young-girl-with-backpack-walking-on-sandy-ground-mTyxMjTiTko
+- `why-beyond-letters.webp`: https://www.pexels.com/photo/girl-in-red-hat-painting-20263901/
+- `why-independence.webp`: https://www.pexels.com/photo/young-child-at-montessori-school-desk-31864418/
+- `why-next-step.webp`: https://unsplash.com/photos/young-girl-with-backpack-walking-on-sandy-ground-mTyxMjTiTko
