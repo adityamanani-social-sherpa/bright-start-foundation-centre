@@ -191,8 +191,11 @@ h1,h2,.pc h3,.card h2{text-wrap:balance}.intro,.head p,.close,.pc p,.box small,.
 @media(max-width:700px){.txt{gap:16px!important}}
 /* Call button: green so it reads as calling */
 .btn.circ{background:#16a34a;color:#fff}.btn.circ:hover{background:#12813b}
-/* Gold main button on the blue banner, where a blue one would disappear */
-.hero .copy .btn.y{background:#fccb0b;color:#132b52}.hero .copy .btn.y:hover{background:#fff}
+/* Banner tint, same as the Zebar site: full photo with a see-through navy gradient from the left and the bottom */
+.hero{background:#0d1f3c}
+@media(min-width:1201px){.hero .bg{object-position:50% 30%!important}.hero::after{background:linear-gradient(90deg,#0d1f3ce6,#0d1f3cb3 40%,#0d1f3c00 72%),linear-gradient(0deg,#0d1f3cb3,#0d1f3c00 60%)!important}}
+@media(max-width:1200px){.hero .bg{height:100%!important;object-position:50% 50%!important}.hero::after{background:#0d1f3ca6!important}}
+@media(max-width:700px){.hero .bg{height:480px!important;object-position:42% 50%!important}.hero::after{background:linear-gradient(#0d1f3c26 0,#0d1f3c4d 130px,#0d1f3cb3 260px,#0d1f3c 480px)!important}.hero .copy{margin-top:116px!important}.hero .copy .lead+p,.hero .copy .p2{color:#ffffffe6}}
 form button.sending{opacity:.7;cursor:wait}.form-note{margin-top:12px;padding:12px 14px;border-radius:4px;font-size:13px;line-height:1.5}.form-note.good{background:#e8f6ee;color:#14532d}.form-note.bad{background:#fdecec;color:#8a1c1c}
 </style></head>
 <body>
