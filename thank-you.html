@@ -163,10 +163,24 @@ section{padding-top:64px}.head{margin-bottom:32px}.stats{padding:16px 0}
 @media(min-width:901px) and (max-width:1200px) and (orientation:landscape){.hero{padding-top:64px}.hero .bg{height:380px}.hero .copy{margin-top:56px}.hero::after{background:linear-gradient(180deg,#132b5226 0,#132b5280 140px,#132b52 400px)!important}}
 /* Colours from the Udgam site: navy #132b52, logo blue #26589d, gold #fccb0b */
 .btn.y{background:#26589d;color:#fff;transition:background .15s,color .15s}.btn.y:hover{background:#132b52}.btn.o{transition:background .15s,color .15s}.btn.o:hover{background:#132b52;border-color:#132b52;color:#fff}
-.hero .copy .btn.y,.cta .btn.y:not(.full){background:#fccb0b;color:#132b52}.hero .copy .btn.y:hover,.cta .btn.y:not(.full):hover{background:#fff}.hero .copy .btn.o:hover,.cta .btn.o:hover{background:#fccb0b;border-color:#fccb0b;color:#132b52}
+.cta .btn.y:not(.full){background:#fff;color:#132b52}.hero .copy .btn.y:hover{background:#2f6bbd}.cta .btn:not(.full):hover{background:#fccb0b;border-color:#fccb0b;color:#132b52}
 .tag,.why i,.pc small,.play,.ar button,.int{color:#132b52}.circ:hover{background:#132b52}
-.nav nav a:hover{color:#26589d}.rank .lucide,.box u .lucide,.step>.lucide,.ls u .lucide,.nur .lucide,.cn .dir,.cn a:hover{color:#26589d}
+.nav nav a:hover{color:#26589d}.cn a:hover,.cols a:hover,.legal a:hover{color:#26589d}
 input:focus,select:focus{outline:2px solid #26589d;outline-offset:0}input[type=checkbox]{accent-color:#26589d}::selection{background:#fccb0b;color:#132b52}
+.chk{display:flex;gap:8px;align-items:flex-start;line-height:1.5}.chk input{flex:none;margin:2px 0 0!important;width:16px;height:16px}
+/* Banner as on the Udgam site: photo across the full width, neutral dark shade, one inset for tag, text and form */
+.hero{background:#1c2433}.hero picture{display:contents}
+@media(min-width:1201px){.nav{height:88px}.nav>img,.nav>a>img{height:74px}.hero{--hd:120px;--in:28px}
+.hero .bg{left:0;right:auto;width:100%;object-position:50% 55%!important}
+.hero::after{background:linear-gradient(90deg,#0c0f14c7 0%,#0c0f14b3 34%,#0c0f1459 54%,#0c0f141a 72%)!important}
+.hero .tag{top:var(--in);left:var(--in)}.hero .copy{left:var(--in);bottom:var(--in)}.hero .card{top:var(--in);right:var(--in);bottom:var(--in)}
+.hero h1{text-shadow:0 2px 20px #0006}.hero .copy .lead+p,.hero .copy .p2{color:#ffffffe0}}
+@media(min-width:1201px) and (max-height:860px){.hero{--in:22px}}
+@media(min-width:1201px) and (max-height:720px){.nav{height:80px}.nav>img,.nav>a>img{height:70px}.hero{--hd:112px;--in:18px}}
+@media(min-width:1201px) and (max-height:620px){.hero{--in:14px}}
+@media(min-width:701px) and (max-width:1200px){.hero::after{background:linear-gradient(180deg,#1c243326 0,#1c243359 200px,#1c2433 520px)!important}}
+@media(min-width:901px) and (max-width:1200px) and (orientation:landscape){.hero::after{background:linear-gradient(180deg,#1c243333 0,#1c243399 140px,#1c2433 380px)!important}}
+@media(max-width:700px){.hero{background:#1c2433}.hero::after{background:linear-gradient(180deg,#1c24331a 0,#1c243333 160px,#1c2433 340px)!important}}
 form button.sending{opacity:.7;cursor:wait}.form-note{margin-top:12px;padding:12px 14px;border-radius:4px;font-size:13px;line-height:1.5}.form-note.good{background:#e8f6ee;color:#14532d}.form-note.bad{background:#fdecec;color:#8a1c1c}
 </style></head>
 <body>
