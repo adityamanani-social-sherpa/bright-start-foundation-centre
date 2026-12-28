@@ -18,12 +18,11 @@ While it is empty, the form opens an email to info@brightstart.in.
 - Awards section: verified awards and logos
 - Parent testimonials section: 3 to 4 real parent videos
 - Programme-wise fees
-- Privacy policy page
 
 ## Stock photos (free licence, not Bright Start children)
 
 Replace these with the school's own photos when available.
 
-- `why-beyond-letters.webp`: https://www.pexels.com/photo/girl-in-red-hat-painting-20263901/
-- `why-independence.webp`: https://www.pexels.com/photo/young-child-at-montessori-school-desk-31864418/
-- `why-next-step.webp`: https://unsplash.com/photos/young-girl-with-backpack-walking-on-sandy-ground-mTyxMjTiTko
+- `why-beyond-letters…webp`: https://www.pexels.com/photo/girl-in-red-hat-painting-20263901/
+- `why-independence…webp`: https://www.pexels.com/photo/young-child-at-montessori-school-desk-31864418/
+- `why-next-step…webp`: https://unsplash.com/photos/young-girl-with-backpack-walking-on-sandy-ground-mTyxMjTiTko
