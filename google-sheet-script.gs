@@ -1,6 +1,6 @@
 // Paste this in your Google Sheet: Extensions > Apps Script.
 // Then Deploy > New deployment > Web app > Execute as: Me, Who has access: Anyone.
-const COLUMNS = ['Parent name', 'Mobile number', 'Programme', 'Interest', 'Consent', 'Form'];
+const COLUMNS = ['Parent name', 'Mobile number', 'Programme', 'Interest', 'Consent', 'Form', 'Preferred centre'];
 
 function doPost(e) {
   const lock = LockService.getScriptLock();
