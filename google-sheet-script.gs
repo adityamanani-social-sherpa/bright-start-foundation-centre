@@ -49,6 +49,7 @@ function getHeadings(tab) {
   const headings = tab.getRange(1, 1, 1, Math.max(tab.getLastColumn(), 1)).getValues()[0].map(h => String(h).trim());
   COLUMNS.filter(name => !headings.includes(name)).forEach(name => {
     headings.push(name);
+    if (headings.length > tab.getMaxColumns()) tab.insertColumnAfter(tab.getMaxColumns());
     tab.getRange(1, headings.length).setValue(name);
   });
   return headings;
