@@ -622,7 +622,7 @@ addEventListener('load',()=>{if(!navigator.connection?.saveData)setTimeout(()=>$
 // ENQUIRY FORM
 // Paste Bright Start's own Google Apps Script link (ending in /exec) between the quotes.
 // While it is empty, the form opens an email to the admissions team instead.
-const SHEET_URL='';
+const SHEET_URL='https://script.google.com/macros/s/AKfycbxCzQNvwxnlJNsP_dW0skdNMQQJHsWdpSo3eKSKqXpXwvcXfgFjnYI_VWv17-KfPoG2/exec';
 const EMAIL='info@brightstart.in';
 $$('form').forEach(form=>form.addEventListener('submit',async e=>{
   e.preventDefault();

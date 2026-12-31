@@ -10,8 +10,8 @@ Admissions landing page for Bright Start Foundation Centre, Ahmedabad (2027–28
 
 ## Enquiry form
 
-In `index.html`, find `SHEET_URL` and paste Bright Start's own Google Apps Script link (ending in `/exec`).
-While it is empty, the form opens an email to info@brightstart.in.
+Both forms save to the Google Sheet "Bright Start Foundation Centre - Website Leads" through the link in `SHEET_URL` in `index.html`.
+The Sheet's code is in `google-sheet-script.gs`. After changing it, use Deploy > Manage deployments > Edit > New version, so the link stays the same.
 
 ## Waiting for the school
 
